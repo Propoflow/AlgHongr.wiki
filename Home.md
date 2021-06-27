@@ -7,7 +7,7 @@ Cette affectation se fait depuis un tableur disponible sur ce repository.
 Ce tableur est libre de droit, vous êtes donc libre d’en faire ce que vous souhaitez et l’adapter à votre guise.
 
 ### Table des matières
-1. [Prérequis](https://github.com/Propoflow/AlgHongr/wiki/Pr%C3%A9requis)
+1. [Prérequis](https://github.com/Propoflow/AlgHongr/wiki/1.-Pr%C3%A9requis)
 1. [Mise en place](https://github.com/Propoflow/AlgHongr/wiki/2.-Mise-en-place)
 1. [Fonctionnement normal](https://github.com/Propoflow/AlgHongr/wiki/3.-Fonctionnement-normal)
 1. Pour aller plus loin
