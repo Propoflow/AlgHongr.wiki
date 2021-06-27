@@ -1,4 +1,3 @@
-# Affectation par Algorithme hongrois
 ## GUIDE DE MISE EN PLAGE ET D’UTILISATION DE L’ALGORITHME HONGROIS POUR L’AFFECTION EN STAGE DES ETUDIANTS
 
 Dans ce guide il va être question de vous permettre d’utiliser le modèle d’affectation dit de l’algorithme hongrois. Ce dernier est un algorithme d’optimisation matricielle. Il cherche à maximiser un poids lors d’affectations contraintes. 
