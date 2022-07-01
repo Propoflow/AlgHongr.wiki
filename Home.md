@@ -2,7 +2,7 @@
 
 Dans ce guide il va être question de vous permettre d’utiliser le modèle d’affectation dit de l’algorithme hongrois. Ce dernier est un algorithme d’optimisation matricielle. Il cherche à maximiser un poids lors d’affectations contraintes. 
 
-C’est donc cette méthode qui est utilisée pour l’affectation des externes en stage à Tours et Clermont-Ferrand. Pour lesquels le poids est l’envie des étudiants d’être affectée à chaque terrain représentée par une note entre 0 et 10.
+C’est donc cette méthode qui est utilisée pour l’affectation des externes en stage à Tours et Clermont-Ferrand. Pour lesquels le poids est l’envie des étudiants d’être affectée à chaque terrain représentée par une note entre 1 et 10.
 Cette affectation se fait depuis un tableur disponible sur ce repository.
 Ce tableur est libre de droit, vous êtes donc libre d’en faire ce que vous souhaitez et l’adapter à votre guise.
 
